@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Adapte un site Astro construit (dist/) pour GitHub Pages sous un sous-chemin.
 // Usage : node scripts/deploy-gh-pages.mjs <dist> <base> <ancienne-origine> <nouvelle-url>
-//   ex. : node scripts/deploy-gh-pages.mjs dist /demo-les-roniers https://les-roniers.kanvostudio.com https://topelus.github.io/demo-les-roniers
+//   ex. : node scripts/deploy-gh-pages.mjs dist /demo-les-roniers https://les-roniers.kanvostudio.com https://kanvostudio.github.io/demo-les-roniers
 //
 // - préfixe les chemins absolus (« /contact/ », « /_astro/… », « /videos/… ») par la base ;
 // - remplace l'ancienne origine (canoniques, Open Graph, sitemap, JSON-LD) par la nouvelle URL ;

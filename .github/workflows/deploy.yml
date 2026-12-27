@@ -26,7 +26,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - name: Adapter au sous-chemin GitHub Pages et vérifier les liens
-        run: node scripts/deploy-gh-pages.mjs dist "/demo-lagune-ventures" "https://demo-sae.kanvostudio.com" "https://topelus.github.io/demo-lagune-ventures"
+        run: node scripts/deploy-gh-pages.mjs dist "/demo-lagune-ventures" "https://demo-sae.kanvostudio.com" "https://kanvostudio.github.io/demo-lagune-ventures"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
